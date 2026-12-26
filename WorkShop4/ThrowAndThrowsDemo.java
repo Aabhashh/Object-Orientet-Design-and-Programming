@@ -45,3 +45,4 @@ public class ThrowAndThrowsDemo {
         System.out.println("Program completed.");
     }
 }
+z
